@@ -30,4 +30,4 @@ MIT License © 2025 — You’re free to use, modify, and share.
 ## ❤️ Support
 If you enjoy this tool, consider buying me a bubble tea 🧋  
 [**Buy Me a Coffee**](https://www.buymeacoffee.com/miw4n)
-git clone https://github.com/your-username/random-wheel.git
+
